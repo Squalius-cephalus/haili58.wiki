@@ -1,7 +1,7 @@
 ### Bill of materials
 * 58 x MX Compatible Switches or GLP(KS-33) Switches
 * 58 x Kailh Hotswap Sockets or GLP Hotswap Sockets
-* 58 x 1N4148 Diodes or 1N4148W T4 SOD-123
+* 60 x 1N4148 Diodes or 1N4148W T4 SOD-123
 * 58 x 1u keycaps
 * 3 x nrf52840 Pro Micro
 * 2 x EC11 Encoders
